@@ -105,7 +105,7 @@
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Fetching_Client_Detials" sap:VirtualizedContainerService.HintSize="750,3694.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Fetching_Client_Detials" sap:VirtualizedContainerService.HintSize="753.3333333333333,3976" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="sd:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
     </Sequence.Variables>
@@ -115,7 +115,7 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="690,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Fetching Client Details process - Started&quot;]" />
-    <Sequence sap2010:Annotation.AnnotationText="Fetching client data from the input source (e.g., Excel file or Orchestrator Queue) to begin the transaction process.&#xA;&#xA;This section reads essential client information such as Client ID, Name, and Country, which will be used in subsequent steps like generating the SHA1 security hash and updating records.&#xA;&#xA;The data is loaded into a DataTable or retrieved as a transaction item, depending on the source. Proper validation is performed to ensure the data is not empty or malformed.&#xA;&#xA;Error handling is implemented to manage issues such as:&#xA;- Missing or inaccessible input file&#xA;- Empty or corrupted data&#xA;" sap:VirtualizedContainerService.HintSize="690,3328" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence sap2010:Annotation.AnnotationText="Fetching client data from the input source (e.g., Excel file or Orchestrator Queue) to begin the transaction process.&#xA;&#xA;This section reads essential client information such as Client ID, Name, and Country, which will be used in subsequent steps like generating the SHA1 security hash and updating records.&#xA;&#xA;The data is loaded into a DataTable or retrieved as a transaction item, depending on the source. Proper validation is performed to ensure the data is not empty or malformed.&#xA;&#xA;Error handling is implemented to manage issues such as:&#xA;- Missing or inaccessible input file&#xA;- Empty or corrupted data&#xA;" sap:VirtualizedContainerService.HintSize="690,3609.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -141,13 +141,13 @@
           </ui:Target>
         </ui:Click.Target>
       </ui:Click>
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge ACME System 1 - Work Items" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="656,2888.6666666666665" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="3cd31ffe-d697-468f-b47f-1975e8076047" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge ACME System 1 - Work Items" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="656,3170" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="3cd31ffe-d697-468f-b47f-1975e8076047" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="622,2646.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="622,2928" sap2010:WorkflowViewState.IdRef="Sequence_3">
               <Sequence.Variables>
                 <Variable x:TypeArguments="sd:DataTable" Name="new_DataTable" />
               </Sequence.Variables>
@@ -199,19 +199,30 @@
               </ui:FilterDataTable>
               <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="588,179.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Data Item Extrated Successfully&quot;]" />
               <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="588,168.66666666666666" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="msedge" />
-              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="Iterating through each row of the filtered client data using a For Each Row loop." DataTable="[new_DataTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="588,1758.6666666666667" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+              <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="Iterating through each row of the filtered client data using a For Each Row loop." DataTable="[new_DataTable]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="588,1928" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
                 <ui:ForEachRow.Body>
                   <ActivityAction x:TypeArguments="sd:DataRow">
                     <ActivityAction.Argument>
                       <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
                     </ActivityAction.Argument>
-                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="586,1550.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="586,1713.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_4">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="552,118.66666666666667" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[string.join(&quot;,&quot;,CurrentRow.ItemArray(0))]" />
+                      <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="552,281.3333333333333" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                        <ui:CommentOut.Body>
+                          <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,169.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,109.33333333333333" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[string.join(&quot;,&quot;,CurrentRow.ItemArray(0))]" />
+                          </Sequence>
+                        </ui:CommentOut.Body>
+                      </ui:CommentOut>
                       <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="552,179.33333333333334" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[string.join(&quot;,&quot;,CurrentRow.ItemArray(0))]" />
                       <ui:OpenBrowser AutomaticallyDownloadWebDriver="{x:Null}" CommunicationMethod="{x:Null}" Hidden="{x:Null}" NewSession="{x:Null}" Private="{x:Null}" UiBrowser="{x:Null}" sap2010:Annotation.AnnotationText="Iterating through each URL from the extracted data and opening it in a browser using the Open Browser activity." BrowserType="[BrowserType.Edge]" DisplayName="Open Browser" sap:VirtualizedContainerService.HintSize="552,1192.6666666666667" sap2010:WorkflowViewState.IdRef="OpenBrowser_1" Url="[string.join(&quot;,&quot;,CurrentRow.ItemArray(0))]">
                         <ui:OpenBrowser.Body>
@@ -293,6 +304,7 @@
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </ui:ForEachRow>
+              <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="588,112" sap2010:WorkflowViewState.IdRef="MessageBox_3" Text="[&quot;Task Completed&quot;]" />
             </Sequence>
           </ActivityAction>
         </uix:NApplicationCard.Body>
